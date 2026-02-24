@@ -1,0 +1,54 @@
+    <div class="mt-6 h-200">
+      <div
+        class="block max-w-xs border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+      >
+        <div class="w-full h-full">
+          <a href="#">
+            <img
+              class="rounded-md"
+              src="./بهترین-لاستیک-4-768x486.webp"
+              alt=""
+            />
+          </a>
+        </div>
+        <div class="w-full h-full p-6">
+          <a href="#">
+            <h5
+              class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+            >
+              بهترین لاستیک برای پژو پارس؛ مقایسه و بررسی پرفروش‌ترین مدل‌ها در
+              بازار
+            </h5>
+          </a>
+          <div class="flex text-[#afb6bc]">
+            <div class="w-1/2 flex justify-center items-center mt-9 gap-x-2">
+              <div>
+                <a
+                  href="#"
+                  class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                >
+                  <img
+                    src="./کیان-سیسان-2-60x60.webp"
+                    class="w-8 h-8 object-cover"
+                    alt=""
+                  />
+                </a>
+              </div>
+              <div class="w-full h-full inline-flex items-center">
+                <p class="text-xs">کیان سیسان</p>
+              </div>
+            </div>
+            <div class="w-1/2 flex mt-9 gap-x-2">
+              <div class="flex items-center">
+                <svg class="w-5 h-5">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full flex items-center">
+                <p class="text-xs">15 بهمن 1404</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

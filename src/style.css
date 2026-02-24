@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "../node_modules/flowbite/dist/flowbite.min.css";
+@import "../node_modules/swiper/swiper-bundle.min.css";
+@layer components {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+@layer components {
+  .firstslider {
+    .swiper {
+      @apply w-full h-full;
+      .swiper-slide {
+        @apply flex justify-center items-center;
+        img {
+          @apply block w-full h-full object-cover;
+        }
+      }
+    }
+  }
+  .heroslider {
+    .swiper {
+      @apply w-full h-full;
+      .swiper-slide {
+        @apply text-center flex justify-center items-center;
+        img {
+          @apply block w-full h-full object-cover;
+        }
+      }
+    }
+  }
+  .sardabirslider {
+    .swiper {
+      @apply w-full h-full;
+      .swiper-slide {
+        @apply text-center flex justify-center items-center;
+        img {
+          @apply block w-full h-full object-cover;
+        }
+      }
+    }
+  }
+}

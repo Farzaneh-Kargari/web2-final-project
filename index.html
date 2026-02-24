@@ -1,0 +1,4467 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>
+      دیجی‌کالا مگ | تکنولوژی، بازی‌های کامپیوتری، فرهنگ‌ و هنر، سلامت و زیبایی
+      و سبک زندگی
+    </title>
+  </head>
+  <body id="top" class="scroll-smooth">
+    <svg class="hidden">
+      <symbol
+        id="games"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M182-200q-51 0-79-35.5T82-322l42-300q9-60 53.5-99T282-760h396q60 0 104.5 39t53.5 99l42 300q7 51-21 86.5T778-200q-21 0-39-7.5T706-230l-90-90H344l-90 90q-15 15-33 22.5t-39 7.5Zm16-86 114-114h336l114 114q2 2 16 6 11 0 17.5-6.5T800-304l-44-308q-4-29-26-48.5T678-680H282q-30 0-52 19.5T204-612l-44 308q-2 11 4.5 17.5T182-280q2 0 16-6Zm510.5-165.5Q720-463 720-480t-11.5-28.5Q697-520 680-520t-28.5 11.5Q640-497 640-480t11.5 28.5Q663-440 680-440t28.5-11.5Zm-80-120Q640-583 640-600t-11.5-28.5Q617-640 600-640t-28.5 11.5Q560-617 560-600t11.5 28.5Q583-560 600-560t28.5-11.5ZM310-440h60v-70h70v-60h-70v-70h-60v70h-70v60h70v70Zm170-40Z"
+        />
+      </symbol>
+      <symbol
+        id="camera"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M240-320h320v-128l160 128v-320L560-512v-128H240v320Zm-80 160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm0-80h640v-480H160v480Zm0-480v480-480Z"
+        />
+      </symbol>
+      <symbol
+        id="technology"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M480-540ZM80-160v-80h400v80H80Zm120-120q-33 0-56.5-23.5T120-360v-360q0-33 23.5-56.5T200-800h560q33 0 56.5 23.5T840-720H200v360h280v80H200Zm600 40v-320H640v320h160Zm-180 80q-25 0-42.5-17.5T560-220v-360q0-25 17.5-42.5T620-640h200q25 0 42.5 17.5T880-580v360q0 25-17.5 42.5T820-160H620Zm100-300q13 0 21.5-9t8.5-21q0-13-8.5-21.5T720-520q-12 0-21 8.5t-9 21.5q0 12 9 21t21 9Zm0 60Z"
+        />
+      </symbol>
+      <symbol
+        id="clothes"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="m240-522-40 22q-14 8-30 4t-24-18L66-654q-8-14-4-30t18-24l230-132h70q9 0 14.5 5.5T400-820v20q0 33 23.5 56.5T480-720q33 0 56.5-23.5T560-800v-20q0-9 5.5-14.5T580-840h70l230 132q14 8 18 24t-4 30l-80 140q-8 14-23.5 17.5T760-501l-40-20v361q0 17-11.5 28.5T680-120H280q-17 0-28.5-11.5T240-160v-362Zm80-134v456h320v-456l124 68 42-70-172-100q-15 51-56.5 84.5T480-640q-56 0-97.5-33.5T326-758L154-658l42 70 124-68Zm160 177Z"
+        />
+      </symbol>
+      <symbol
+        id="home"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"
+        />
+      </symbol>
+      <symbol
+        id="food"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M640-320q50 0 85 35t35 85q0 50-35 85t-85 35q-38 0-68.5-22T528-160H274l-40 62q-9 14-25.5 17.5T178-86q-14-9-17.5-25.5T166-142l158-242q-72-33-118-101.5T160-640h560q0 86-46 154.5T556-384l23 36q-21 10-34.5 20T515-300l-40-62q-8 2-17 2h-36q-9 0-17-2l-79 122h202q13-36 43.5-58t68.5-22Zm28.5 148.5Q680-183 680-200t-11.5-28.5Q657-240 640-240t-28.5 11.5Q600-217 600-200t11.5 28.5Q623-160 640-160t28.5-11.5ZM440-440q60 0 109.5-33t74.5-87H256q26 54 75 87t109 33ZM336-680q5-29-1.5-49T307-775q-20-26-26.5-49.5T279-880h40q-5 29 1.5 48.5T348-786q21 26 27 49.5t1 56.5h-40Zm100 0q5-29-1-49t-27-46q-21-25-27.5-48.5T379-880h40q-5 29 1.5 48.5T448-786q20 25 26.5 48.5T476-680h-40Zm100 0q5-29-1-49t-27-46q-21-25-27.5-48.5T479-880h40q-5 29 1.5 48.5T548-786q20 25 26.5 48.5T576-680h-40Zm-96 240Z"
+        />
+      </symbol>
+      <symbol
+        id="article"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M280-280h280v-80H280v80Zm0-160h400v-80H280v80Zm0-160h400v-80H280v80Zm-80 480q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"
+        />
+      </symbol>
+      <symbol
+        id="search"
+        xmlns="http://www.w3.org/2000/svg"
+        x="0px"
+        y="0px"
+        viewBox="0 0 50 50"
+      >
+        <path
+          d="M 21 3 C 11.621094 3 4 10.621094 4 20 C 4 29.378906 11.621094 37 21 37 C 24.710938 37 28.140625 35.804688 30.9375 33.78125 L 44.09375 46.90625 L 46.90625 44.09375 L 33.90625 31.0625 C 36.460938 28.085938 38 24.222656 38 20 C 38 10.621094 30.378906 3 21 3 Z M 21 5 C 29.296875 5 36 11.703125 36 20 C 36 28.296875 29.296875 35 21 35 C 12.703125 35 6 28.296875 6 20 C 6 11.703125 12.703125 5 21 5 Z"
+        ></path>
+      </symbol>
+      <symbol
+        id="time"
+        stroke="currentcolor"
+        fill="currentcolor"
+        xmlns="http://www.w3.org/2000/svg"
+        height="18px"
+        viewBox="0 -960 960 960"
+        width="18px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-400Zm0 320q133 0 226.5-93.5T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 133 93.5 226.5T480-160Z"
+        />
+      </symbol>
+      <symbol
+        id="profile"
+        stroke="currentcolor"
+        fill="currentcolor"
+        xmlns="http://www.w3.org/2000/svg"
+        height="19px"
+        viewBox="0 -960 960 960"
+        width="19px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm146.5-204.5Q340-521 340-580t40.5-99.5Q421-720 480-720t99.5 40.5Q620-639 620-580t-40.5 99.5Q539-440 480-440t-99.5-40.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm100-95.5q47-15.5 86-44.5-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160q53 0 100-15.5ZM523-537q17-17 17-43t-17-43q-17-17-43-17t-43 17q-17 17-17 43t17 43q17 17 43 17t43-17Zm-43-43Zm0 360Z"
+        />
+      </symbol>
+      <symbol
+        id="dots"
+        stroke="currentcolor"
+        fill="currentcolor"
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="24px"
+        fill="#1f1f1f"
+      >
+        <path
+          d="M240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400Z"
+        />
+      </symbol>
+      <symbol
+        id="instagram"
+        id="dots"
+        stroke="currentcolor"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M16.033 3H7.967A4.973 4.973 0 003 7.967v8.066A4.973 4.973 0 007.967 21h8.066A4.973 4.973 0 0021 16.033V7.967A4.973 4.973 0 0016.033 3zm3.37 13.033a3.374 3.374 0 01-3.37 3.37H7.967a3.374 3.374 0 01-3.37-3.37V7.967a3.374 3.374 0 013.37-3.37h8.066a3.374 3.374 0 013.37 3.37v8.066zM7.362 12A4.643 4.643 0 0112 7.362 4.643 4.643 0 0116.638 12 4.643 4.643 0 0112 16.638 4.643 4.643 0 017.362 12zM12 15.041a3.044 3.044 0 01-3.041-3.04A3.045 3.045 0 0112 8.958 3.045 3.045 0 0115.041 12 3.044 3.044 0 0112 15.041zm4.005-8.69c.218-.219.52-.343.828-.343.308 0 .61.124.828.343a1.176 1.176 0 010 1.656c-.218.218-.52.343-.828.343a1.18 1.18 0 01-.828-.343 1.18 1.18 0 01-.343-.828c0-.309.125-.611.343-.828z"
+          clip-rule="evenodd"
+        ></path>
+      </symbol>
+      <symbol
+        id="aparat"
+        stroke="currentcolor"
+        fill="currentcolor"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 33 32"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M10.58 4.07a5.768 5.768 0 00-.804.33c-.66.324-1.321.978-1.626 1.609-.172.347-.546 1.597-.804 2.667-.029.11.184-.075.781-.671 1.184-1.192 2.31-1.95 3.763-2.546.65-.266 1.92-.625 2.47-.7.168-.024.294-.052.277-.064a28.734 28.734 0 00-1.195-.347c-1.046-.284-1.241-.319-1.856-.342-.494-.017-.781 0-1.005.064zm1.207 2.523a10.498 10.498 0 013.493-.984 10.5 10.5 0 016.877 1.76c2.333 1.573 3.861 3.911 4.436 6.77.149.746.149 2.957 0 3.703-.575 2.859-2.103 5.197-4.436 6.77a10.405 10.405 0 01-10.37.776 10.4 10.4 0 01-5.831-7.899c-.11-.74-.11-2.257 0-2.997a10.399 10.399 0 015.831-7.9zm4.395 5.463c.408-1.592-.643-3.276-2.258-3.611-.994-.209-1.947.086-2.688.827-1.173 1.18-1.178 2.969-.018 4.138 1.615 1.626 4.39.868 4.964-1.354zm5.332-2.142c1.333.348 2.223 1.482 2.223 2.83 0 .874-.247 1.499-.833 2.09-.402.404-.89.682-1.413.81-.724.167-1.333.092-2.04-.261-1.149-.567-1.81-1.898-1.557-3.13.132-.649.35-1.06.816-1.534.603-.608 1.224-.874 2.068-.886.224-.005.558.035.736.081zm-3.982 6.111c0-.463-.27-.885-.706-1.11-1.08-.562-2.264.566-1.758 1.683.155.347.258.457.597.614.902.428 1.867-.186 1.867-1.187zm-5.165.284c.173.029.523.162.776.289 1.149.567 1.81 1.898 1.557 3.13-.132.649-.35 1.06-.816 1.534-.942.955-2.258 1.163-3.464.55-1.546-.787-2.057-2.83-1.069-4.277.66-.954 1.85-1.44 3.016-1.226zm9.813 4.93c.316-1.522-.643-3.055-2.154-3.449a2.991 2.991 0 00-2.838.776 2.935 2.935 0 00.017 4.172c.89.897 2.24 1.11 3.43.532.695-.335 1.379-1.238 1.545-2.031zM23.48 7.212c-.144-.104-.259-.208-.259-.231 0-.024.172.011.39.069.213.058.8.214 1.305.347 1.23.319 1.746.579 2.327 1.152a3.627 3.627 0 011.091 2.639c0 .457-.046.694-.367 1.932a46.007 46.007 0 01-.397 1.435c-.017.012-.057-.167-.098-.399-.235-1.504-.89-3.165-1.723-4.41-.609-.92-1.614-2.036-2.27-2.534zM4.893 17.831c0 .023-.144.578-.316 1.238-.27 1.036-.316 1.273-.316 1.725 0 1.024.373 1.92 1.086 2.632.614.608 1.028.81 2.545 1.216.672.179 1.235.318 1.246.312.012-.011-.051-.08-.143-.15-.322-.25-1.362-1.296-1.707-1.725-1.05-1.302-1.867-3.026-2.223-4.664-.103-.492-.172-.717-.172-.584zm19.442 6.151c.287-.295.626-.671.752-.84.127-.161.236-.277.247-.248.023.07-.591 2.367-.74 2.755-.288.787-.995 1.545-1.788 1.938-1.074.532-1.786.544-3.55.07-1.334-.358-1.333-.36-1.31-.382a5.53 5.53 0 01.62-.145 11.493 11.493 0 005.769-3.148z"
+          clip-rule="evenodd"
+        ></path>
+      </symbol>
+      <symbol
+        id="telegram"
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        fill="currentColor"
+        class="bi bi-telegram"
+        viewBox="0 0 16 16"
+      >
+        <path
+          d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09"
+        />
+      </symbol>
+      <symbol
+        id="twitter"
+        xmlns="http://www.w3.org/2000/svg"
+        x="0px"
+        y="0px"
+        width="20"
+        height="20"
+        viewBox="0 0 48 48"
+      >
+        <polygon
+          fill="#616161"
+          points="41,6 9.929,42 6.215,42 37.287,6"
+        ></polygon>
+        <polygon
+          fill="#fff"
+          fill-rule="evenodd"
+          points="31.143,41 7.82,7 16.777,7 40.1,41"
+          clip-rule="evenodd"
+        ></polygon>
+        <path
+          fill="#616161"
+          d="M15.724,9l20.578,30h-4.106L11.618,9H15.724 M17.304,6H5.922l24.694,36h11.382L17.304,6L17.304,6z"
+        ></path>
+      </symbol>
+    </svg>
+    <!-- header -->
+    <header>
+      <nav class="w-full z-20 top-0 start-0 border-b border-stone-200">
+        <div
+          class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4"
+        >
+          <a
+            href="https://flowbite.com/"
+            class="flex items-center w-32 h-18 lg:w-40 h-10"
+          >
+            <img src="./logo-digikala.JPG" class="object-contain" />
+          </a>
+          <button
+            data-collapse-toggle="navbar-default"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base lg:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+            aria-controls="navbar-default"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-6 h-6"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-width="2"
+                d="M5 7h14M5 12h14M5 17h14"
+              />
+            </svg>
+          </button>
+          <div class="hidden w-full lg:block lg:w-auto" id="navbar-default">
+            <ul
+              class="font-medium flex flex-col gap-y-2 p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft lg:flex-row lg:gap-x-8 lg:mt-0 lg:border-0 lg:bg-neutral-primary"
+            >
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#article"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+                  aria-current="page"
+                  >جدیدترین مطالب</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#technology"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >تکنولوژی و کالای دیجیتال</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#games"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >بازی و سرگرمی</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#camera"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >هنر و کتاب</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#clothes"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >مد و سبک زندگی</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#home"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >خانه و دکوراسیون</a
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <svg class="w-6 h-6 fill-current text-[#6b7074]">
+                  <use href="#food"></use>
+                </svg>
+                <a
+                  href="#"
+                  class="block py-2 px-3 text-sm text-[#6b7074] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
+                  >آشپزی و تغذیه</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- hashtag haye dagh -->
+    <div class="firstslider w-full h-fit mt-3 md:hidden">
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div
+            class="swiper-slide bg-[#f6f5f4] p-2 text-center text-[#32b4fd] rounded-sm"
+          >
+            #سینمای جهان
+          </div>
+          <div
+            class="swiper-slide bg-[#f6f5f4] p-2 text-center text-[#32b4fd] rounded-sm"
+          >
+            #سامسونگ
+          </div>
+          <div
+            class="swiper-slide bg-[#f6f5f4] p-2 text-center text-[#32b4fd] rounded-sm"
+          >
+            #اپل-Apple
+          </div>
+          <div
+            class="swiper-slide bg-[#f6f5f4] p-2 text-center text-[#32b4fd] rounded-sm"
+          >
+            #شیائومی
+          </div>
+          <div
+            class="swiper-slide bg-[#f6f5f4] p-2 text-center text-[#32b4fd] rounded-sm"
+          >
+            #آیفون
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+    <div class="w-255 h-full md:flex md:mx-auto md:mt-3 hidden md:block">
+      <div class="w-220 h-full flex items-center gap-1">
+        <div class="w-fit h-fit p-2">هشتگ های داغ:</div>
+        <div
+          class="w-fit h-fit bg-[#F6F5F4] rounded-lg p-2 space-x-5 text-blue-400"
+        >
+          <a href=""># سینمای جهان</a>
+          <a href=""># سامسونگ</a>
+          <a href=""># اپل-Apple</a>
+          <a href=""># مراقبت از پوست</a>
+          <a href=""># مراقبت از مو</a>
+        </div>
+      </div>
+      <div class="w-35 h-full flex justify-center items-center">
+        <svg class="w-8 h-8">
+          <use href="#search"></use>
+        </svg>
+      </div>
+    </div>
+    <!-- hero-section -->
+    <!-- mobile & Tablet -->
+    <section class="heroslider mt-5 md:hidden">
+      <div class="swiper heroswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./parsian-coin-investment-pros-cons-2.webp" alt="" />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >مزایا و معایب سکه پارسیان برای سرمایه‌‌گذاری چیست؟</span
+            >
+          </div>
+          <div class="swiper-slide relative">
+            <img src="./chatgpt-app-icon-light.webp" alt="" />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >تبلیغات متنی به انتهای پاسخ‌های ChatGPT اضافه شد</span
+            >
+          </div>
+          <div class="swiper-slide">
+            <img src="./est-medical-back-brace-for-lumbar-disc-1.webp" alt="" />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >بهترین کمربند طبی برای دیسک کمر</span
+            >
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="./Will_Bitcoin_prices_rebound.original_resized.webp"
+              alt=""
+            />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد</span
+            >
+          </div>
+          <div class="swiper-slide">
+            <img src="./best-switch-2-games.webp" alt="" />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >۵۰ بازی برتر نینتندو سوییچ ۲؛ از سایبرپانک ۲۰۷۷ تا
+              سیلک‌سانگ</span
+            >
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+    <!-- hero-desktop -->
+    <section class="w-255 h-full mx-auto hidden md:block">
+      <div class="w-full h-full hidden md:block md:mt-5">
+        <a href="">
+          <img
+            src="./TV.W.webp"
+            class="w-full h-full object-cover p-2"
+            alt=""
+          />
+        </a>
+      </div>
+      <div class="w-full h-120 flex">
+        <div class="w-[50%] h-full relative">
+          <img
+            src="./chatgpt-app-icon-light.webp"
+            class="w-full h-full object-cover p-2"
+            alt=""
+          />
+          <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+            >تبلیغات متنی به انتهای پاسخ‌های ChatGPT اضافه شد</span
+          >
+        </div>
+        <div class="w-[50%] h-full flex flex-wrap">
+          <div class="w-1/2 h-1/2 relative">
+            <img
+              src="./parsian-coin-investment-pros-cons-2.webp"
+              class="w-full h-full object-cover p-2"
+              alt=""
+            />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >مزایا و معایب سکه پارسیان برای سرمایه‌‌گذاری چیست؟</span
+            >
+          </div>
+          <div class="w-1/2 h-1/2 relative">
+            <img
+              src="./est-medical-back-brace-for-lumbar-disc-1.webp"
+              class="w-full h-full object-cover p-2"
+              alt=""
+            />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >بهترین کمربند طبی برای دیسک کمر</span
+            >
+          </div>
+          <div class="w-1/2 h-1/2 relative">
+            <img
+              src="./Will_Bitcoin_prices_rebound.original_resized.webp"
+              class="w-full h-full object-cover p-2"
+              alt=""
+            />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >سقوط سنگین بیت‌کوین بازارهای مالی را شوکه کرد</span
+            >
+          </div>
+          <div class="w-1/2 h-1/2 relative">
+            <img
+              src="./best-switch-2-games.webp"
+              class="w-full h-full object-cover p-2"
+              alt=""
+            />
+            <span class="absolute bottom-4 right-4 text-lg font-bold text-white"
+              >۵۰ بازی برتر نینتندو سوییچ ۲؛ از سایبرپانک ۲۰۷۷ تا
+              سیلک‌سانگ</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- montakhab sardabir -->
+    <section class="w-265 h-fit mx-auto mt-6">
+      <div class="w-full h-fit text-[#6b7074] flex items-baseline gap-x-5 mr-6">
+        <div class="font-bold">
+          منتخب <span class="font-normal">سردبیر</span>
+        </div>
+        <div class="w-180 h-0.5 bg-gray-300"></div>
+        <button
+          class="border border-gray-400 font-bold px-6 py-2 rounded-md hidden lg:block"
+        >
+          مشاهده عناوین بیشتر
+        </button>
+      </div>
+    </section>
+    <!-- sardabir swiper -->
+    <section class="sardabirslider mt-5">
+      <div class="swiper sardabirswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cover"
+                      src="./بهترین-لاستیک-4-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      بهترین لاستیک برای پژو پارس؛ مقایسه و بررسی پرفروش‌ترین
+                      مدل‌ها در بازار
+                    </h5>
+                  </a>
+                  <div class="mt-auto flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./کیان-سیسان-2-60x60.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">کیان سیسان</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">15 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cove"
+                      src="./best-switch-2-games.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      ۵۰ بازی برتر نینتندو سوییچ ۲؛ از سایبرپانک ۲۰۷۷ تا
+                      سیلک‌سانگ
+                    </h5>
+                  </a>
+                  <div class="mt-auto flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./Vahid_Golbad-60x60.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">وحید گلباد</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">15 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cove"
+                      src="./egg-white-face-mask-1-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      بطرز تهیه ماسک صورت با سفیده تخم مرغ؛ معجره‌ی پوستی شفاف و
+                      بدون لک
+                    </h5>
+                  </a>
+                  <div class="flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./0T3A3748-scaled-e1758107984660-60x60.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">مریم بابایی</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">14 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cove"
+                      src="./Zootopia-2-Movie-Review-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      نقد انیمیشن «زوتوپیا ۲»؛ زوتروپلیس و پنجه‌های پشت پرده
+                    </h5>
+                  </a>
+                  <div class="flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./Default_Profile_Picture1.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">متین میرزایی</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">13 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full aspect-[4/3] object-cove"
+                      src="./herbal-plus-tablets-side-effects-1-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading line-clamp-2"
+                    >
+                      عوارض قرص هربال پلاس برای لاغری
+                    </h5>
+                  </a>
+                  <div
+                    class="mt-auto flex items-center justify-between text-[#afb6bc]"
+                  >
+                    <div class="w-1/2 flex items-center mt-5 gap-x-2">
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./0T3A3748-scaled-e1758107984660-60x60.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">مریم بابایی</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-5 gap-x-2">
+                      <div class="flex items-center gap-x-2">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">13 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cove"
+                      src="./خرید-تلویزیون-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      تلویزیون سام بهتر است یا اسنوا؛ مقایسه کیفیت و ارزش خرید
+                      دو برند ایرانی
+                    </h5>
+                  </a>
+                  <div class="flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./کیان-سیسان-2-60x60.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">کیان سیسان</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">13 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-[420px] sm:h-auto">
+            <div class="mt-2">
+              <div
+                class="flex flex-col h-full w-full border border-gray-100 border-b-gray-600 rounded-md shadow-xs"
+              >
+                <div class="w-full h-full">
+                  <a href="#">
+                    <img
+                      class="rounded-md w-full h-auto object-cove"
+                      src="./thumb-1920-1373011-768x486.webp"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full p-6">
+                  <a href="#">
+                    <h5
+                      class="mb-4 text-sm text-[#6a7075] font-semibold tracking-tight text-heading"
+                    >
+                      ۸ فیلم اکشن بزرگ ۲۰۲۶ که انتظارشان را می‌کشیم
+                    </h5>
+                  </a>
+                  <div class="flex sm:flex-row text-[#afb6bc]">
+                    <div
+                      class="w-1/2 flex justify-center items-center mt-9 gap-x-2"
+                    >
+                      <div>
+                        <a
+                          href="#"
+                          class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                        >
+                          <img
+                            src="./Default_Profile_Picture1.webp"
+                            class="w-8 h-8 object-cover"
+                            alt=""
+                          />
+                        </a>
+                      </div>
+                      <div class="w-full h-full inline-flex items-center">
+                        <p class="text-xs">نیما رمضانپور</p>
+                      </div>
+                    </div>
+                    <div class="w-1/2 flex mt-9 gap-x-2">
+                      <div class="flex items-center">
+                        <svg class="w-5 h-5">
+                          <use href="#time"></use>
+                        </svg>
+                      </div>
+                      <div class="w-full flex items-center">
+                        <p class="text-xs">15 بهمن 1404</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--News & articles for mobile -->
+    <section class="w-265 h-fit mx-auto mt-6 bg-[#fafafa] md:hidden">
+      <div class="w-full h-fit text-[#6b7074] flex items-baseline gap-x-5 mr-6">
+        <div class="font-bold mt-6">
+          جدیدترین <span class="font-normal">اخبار و مقاله ها</span>
+        </div>
+        <div class="w-180 h-0.5 bg-gray-300"></div>
+      </div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./قیمت-سکه-2-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">بهترین سکه برای سرمایه‌گذاری کدام است؟</h3>
+          </div>
+          <div class="w-full flex mt-15">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">1 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">حسین بشاگردی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./death-stranding-2-284x180.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              ببینید؛ دث استرندینگ ۲ اواخر اسفند با ویژگی‌های جذابی روی کامپیوتر
+              منتشر می‌شود
+            </h3>
+          </div>
+          <div class="w-full flex mt-6">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">41 دقیقه قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">وحید گلباد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./1_resized-1-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              گین آپ؛ از قرص تا پودر به همراه عوارض و قیمت
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">3 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">واحد تبلیغات</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./پاک_کننده-2-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              بهترین پاک‌کننده روکش صندلی ماشین؛ کدام محصول بیشترین تاثیر را
+              دارد؟
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">5 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">کیان سیسان</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./1_resized-3-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">جنگنده J36؛ از مشخصات تا قیمت</h3>
+          </div>
+          <div class="w-full flex mt-15">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">7 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">یوسف اسفندیاری</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./best-silver-bar-buying-guide-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              راهنمای خرید بهترین شمش نقره؛ چطور از رشد قیمت نقره سود بگیریم؟
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">8 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">حسین بشاگردی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./SilentHillTownfall-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              «سایلنت هیل: تاون‌فال» یک بازی ترسناک اول شخص است؛ تریلر آن را
+              تماشا کنید
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">8 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">وحید گلباد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Essential-food-tips-in-Ramadan-2-min-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">تاریخ شروع و پایان ماه رمضان ۱۴۰۴</h3>
+          </div>
+          <div class="w-full flex mt-15">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">8 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">سوگند طرازانی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./olive-hair-color-1-Copy-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">جدیدترین مدل‌ها و ترکیب رنگ مو زیتونی</h3>
+          </div>
+          <div class="w-full flex mt-15">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">11 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">مریم بابایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./شستن-پرده-1-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              شستن پرده در لباسشویی؛ آموزش سریع، ایمن و بدون آسیب
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">11 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">فاطمه حسن آقایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./chatgpt-4o_d74y_resized-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              شرکت OpenAI سرانجام مدل هوش مصنوعی GPT-4o را بازنشسته کرد
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">12 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">یوسف اسفندیاری</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Samsung-Galaxy-S26-Plus-AH-exclusive-color-variations-3-1154x769_resized-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              نمونه‌ی اولیه گلکسی S26 پلاس در معرض فروش گذاشته شد!
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">13 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">یوسف اسفندیاری</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./d52910972ef108c148b8f5cf011fab2d-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              شبکه اجتماعی ایکس به تالار معاملات رمزارز و سهام تبدیل می‌شود
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">14 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">یوسف اسفندیاری</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Control_Resonant-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              ببینید؛ گیم‌پلی جدید Control Resonant یادآور دویل می کرای است
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">22 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">امیر حسین میرزایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./New_John_Wick_Game-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              بازی «جان ویک» برای کنسول‌ها و کامپیوتر معرفی شد؛ یک اکشن رزمی تن
+              به تن
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">23 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">امیر حسین میرزایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./DOOM_THE_DARK_AGES-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">ببینید؛ مجسمه‌ی عظیم دووم اسلیر معرفی شد</h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">دیروز</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">وحید گلباد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./apple-invite-ny_resized-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              اپل از برگزاری یک مراسم در تاریخ ۱۳ اسفند خبر داد؛ رونمایی از
+              آیفون 17e؟
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">30 دقیقه قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">یوسف اسفندیاری</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./عکس-دوم-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              قصه‌های خواب‌آور صوتی برای کودکان؛ بهترین داستان‌های آرامش‌بخش قبل
+              از خواب
+            </h3>
+          </div>
+          <div class="w-full flex mt-6">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">1 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">کیان سیسان</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Marathon-1-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              ماراتن به‌زودی یک نسخه‌ی رایگان موقت دریافت می‌کند؛ تریلر جدید آن
+              را تماشا کنید
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">1 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">وحید گلباد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Jumanji-movies-ranked-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              رتبه‌بندی فیلم‌های «جومانجی» از بدترین تا بهترین
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">4 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">نیما رمضانپور</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Saros_Gameplay-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              ببینید؛ از ویدیوی گیم‌پلی جدید ساروس رونمایی شد
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">10 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">وحید گلباد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./MV5BODY2MjhmM2UtM2MyZC00YzdmLWJiZjctODZlNDE0NTUwYjY3XkEyXkFqcGc@._V1_-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              فیلم «بلندی‌های بادگیر» عاشقانه صدر گیشه را در آغوش گرفت (باکس
+              آفیس هفته)
+            </h3>
+          </div>
+          <div class="w-full flex mt-10">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">10 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">نیما رمضانپور</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./وسایل-سالمندان-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              معرفی وسایل کمکی برای دستشویی سالمندان؛ راهنمای کامل افزایش ایمنی
+              در سرویس بهداشتی
+            </h3>
+          </div>
+          <div class="w-full flex mt-5">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">4 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">فاطمه حسن آقایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-50 h-0.5 bg-gray-300 mt-3"></div>
+      <div class="max-w-sm h-30 flex gap-x-2 mt-5">
+        <div class="w-[30%] h-full p-2">
+          <img
+            src="./Marvel_Tokon_X-Men_Team-768x486.webp"
+            class="w-full h-full object-cover"
+            alt=""
+          />
+        </div>
+        <div class="w-[70%] h-30 p-2">
+          <div class="line-clamp-3">
+            <h3 class="text-sm">
+              گروه ایکس‌من در بازی مبارزه‌ای Marvel Tokon معرفی شدند؛ گیم‌پلی آن
+              را ببینید
+            </h3>
+          </div>
+          <div class="w-full flex mt-9">
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-5 h-5 text-[#afb6bc]">
+                  <use href="#time"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">3 ساعت قبل</div>
+            </div>
+            <div class="w-[50%] flex gap-x-1 items-center h-fit">
+              <div class="">
+                <svg class="w-6 h-6 text-[#afb6bc]">
+                  <use href="#profile"></use>
+                </svg>
+              </div>
+              <div class="w-full text-xs text-[#afb6bc]">امیر حسین میرزایی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-sm h-25 flex justify-center items-center">
+        <button
+          type="button"
+          class="bg-[#ff637d] text-[#fff] text-[4vw] font-bold rounded-sm px-4 py-1.5"
+        >
+          عناوین بیشتر
+        </button>
+      </div>
+    </section>
+
+    <!-- New Videos for mobile -->
+    <div
+      class="max-w-sm md:hidden flex justify-center mt-5 text-[#6b7074] font-bold"
+    >
+      جدیدترین ویدیو ها
+    </div>
+    <div class="max-w-sm h-0.5 mt-3 md:hidden bg-gray-200"></div>
+    <section class="sardabirslider mt-5 md:hidden">
+      <div class="swiper sardabirswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./toy-story-5-first-trailer.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    اولین تریلر «داستان اسباب بازی ۵» وودی و ...
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>13 ساعت قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./گوشواره-ژوپینگ-2-308x192.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    راهنمای خرید گوشواره ژوپینگ ............
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>2 هفته قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./Daredevil-season-2-teaser.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    ببینید؛ اولین تیزر فصل دوم «دردویل: تولد ...
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>3 هفته قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./Avengers_Doomsday_teaser.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    اولین تیزر فیلم «انتقام‌جویان: روز نابود ...
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>3 ماه قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./FortniteYukisRevenger.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    ببینید؛ دنباله‌ی «کیل بیل» یک فیلم انیمی ...
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>2 ماه قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="h-full">
+              <div
+                class="flex flex-col h-full border border-gray-200 rounded-md shadow-sm overflow-hidden"
+              >
+                <a href="#">
+                  <img
+                    src="./SuperMarioGalaxyMovieTrailer.webp"
+                    class="w-full aspect-[4/3] object-cover"
+                    alt=""
+                  />
+                </a>
+
+                <div class="p-5 flex flex-col">
+                  <h5
+                    class="text-sm font-semibold text-gray-700 mb-4 line-clamp-2"
+                  >
+                    اولین تریلر فیلم سوپر ماریو گلکسی از دنب ...
+                  </h5>
+
+                  <div
+                    class="mt-auto flex justify-between items-center text-xs text-gray-400"
+                  >
+                    <div class="flex items-center">
+                      <svg class="w-4 h-4"><use href="#time"></use></svg>
+                      <span>3 ماه قبل</span>
+                    </div>
+                    <div class="flex items-center">
+                      <span class="text-4xl">...</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-sm h-25 flex justify-center items-center">
+        <button
+          type="button"
+          class="bg-[#ff637d] text-[#fff] text-[4vw] font-bold mt-15 rounded-sm px-4 py-1.5"
+        >
+          ویدیو های بیشتر
+        </button>
+      </div>
+      <div class="max-w-sm mt-8">
+        <img src="./mag-plus.webp" class="mx-auto" alt="" />
+      </div>
+    </section>
+
+    <!-- rahnamaye kharid (Mobile) -->
+    <section class="md:hidden max-w-sm">
+      <div class="w-full h-fit text-[#6b7074] flex items-baseline gap-x-5 mr-6">
+        <div class="font-black mt-6">راهنمای خرید</div>
+        <div class="w-65 h-0.5 bg-gray-300"></div>
+      </div>
+    </section>
+    <section class="kharidcontainer md:hidden mt-7">
+      <div class="swiper sardabirswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./digikala-kalabarg-shopping-guide-150x150.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  راهنمای خرید با کالابرگ از دیجی کالا؛ لیست اقلام و نحوه پرداخت
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 روز قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./قرص-ویتامین-e-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  لیست بهترین قرص‌های ویتامین E
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">2 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./Lamel-eyeshadow-palette-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  ماندگارترین پالت سایه رنگی ساخت برند انگلیسی لامل
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./The-best-Lamel-glitter-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  بهترین گلیتر تولید انگلستان در دیجی‌کالا
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./سوپر-مارکت-4-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  شگردهای خرید در سوپرمارکت پس از حذف ارز ترجیحی
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">8 ساعت قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-sm h-20 flex justify-center items-center mt-3">
+        <button
+          type="button"
+          class="border border-gray-400 rounded-md py-2 px-4 text-sm text-[#7c7c7c] font-bold"
+        >
+          مشاهده عناوین بیشتر
+        </button>
+      </div>
+    </section>
+    <!-- khandaniha (mobile) -->
+    <section class="md:hidden max-w-sm">
+      <div class="w-full h-fit text-[#6b7074] flex items-baseline gap-x-5 mr-6">
+        <div class="font-black mt-6">خواندنی ها</div>
+        <div class="w-65 h-0.5 bg-gray-300"></div>
+      </div>
+    </section>
+    <section class="kharidcontainer md:hidden mt-7">
+      <div class="swiper sardabirswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./digital-gold-investment-2-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  چرا طلای دیجیتال بخریم؛ راهنمای جامع سرمایه‌گذاری آنلاین طلا
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./A-mother-talks-to-her-child-who-has-anxiety-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  علائم اضطراب در کودکان و روش‌های مقابله با آن
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./cake-recipes-for-nowruz-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  ۱۰ مدل کیک عید نوروز برای سفره هفت‌سین + طرز تهیه
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">1 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./01_mung-brunet-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  کاشت سبزه ماش فوری و مرحله‌به‌مرحله + بهترین زمان
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">1 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img src="./haft-seen-1-60x60.webp" class="rounded-sm" alt="" />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  ۶۰ ایده برای تزیین سفره هفت سین
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">6 روز قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./home-outfits-for-nowruz-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  انواع مدل لباس خانگی برای عید (نوروز ۱۴۰۵)
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">1 هفنه قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./Food-for-Ramadan-Suhoor-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  سحری چی بخوریم؛ لیست غذاهای سحری ماه رمضان
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">5 ساعت قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./woman-manto-for-new-year-5-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  مدل مانتو فوق العاده شیک و جدید ۱۴۰۵
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">1 ساعت قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img src="./father-day-60x60.webp" class="rounded-sm" alt="" />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  کادو روز پدر؛ ۱۱۰ ایده جذاب برای هدیه روز پدر
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">1 ماه قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-sm h-20 flex justify-center items-center mt-3">
+        <button
+          type="button"
+          class="border border-gray-400 rounded-md py-2 px-4 text-sm text-[#7c7c7c] font-bold"
+        >
+          مشاهده عناوین بیشتر
+        </button>
+      </div>
+    </section>
+    <!-- rahnamaye kharid (Mobile) -->
+    <section class="md:hidden max-w-sm">
+      <div class="w-full h-fit text-[#6b7074] flex items-baseline gap-x-5 mr-6">
+        <div class="font-black mt-6">راهنمای خرید</div>
+        <div class="w-65 h-0.5 bg-gray-300"></div>
+      </div>
+    </section>
+    <section class="kharidcontainer md:hidden mt-7">
+      <div class="swiper sardabirswiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./digikala-kalabarg-shopping-guide-150x150.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  راهنمای خرید با کالابرگ از دیجی کالا؛ لیست اقلام و نحوه پرداخت
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 روز قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./قرص-ویتامین-e-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  لیست بهترین قرص‌های ویتامین E
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">2 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./Lamel-eyeshadow-palette-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  ماندگارترین پالت سایه رنگی ساخت برند انگلیسی لامل
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./The-best-Lamel-glitter-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  بهترین گلیتر تولید انگلستان در دیجی‌کالا
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">3 هفته قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="w-full h-30 flex border border-gray-200 md:border-b-0">
+              <div class="w-3/10 h-full flex items-center justify-end">
+                <img
+                  src="./سوپر-مارکت-4-60x60.webp"
+                  class="rounded-sm"
+                  alt=""
+                />
+              </div>
+              <div class="w-7/10 h-full flex flex-col">
+                <div
+                  class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+                >
+                  شگردهای خرید در سوپرمارکت پس از حذف ارز ترجیحی
+                </div>
+
+                <div
+                  class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+                >
+                  <div class="">
+                    <svg class="w-5 h-5">
+                      <use href="#time"></use>
+                    </svg>
+                  </div>
+                  <div class="">8 ساعت قبل</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-sm h-20 flex justify-center items-center mt-3">
+        <button
+          type="button"
+          class="border border-gray-400 rounded-md py-2 px-4 text-sm text-[#7c7c7c] font-bold"
+        >
+          مشاهده عناوین بیشتر
+        </button>
+      </div>
+    </section>
+
+    <!-- New Videos for tablet & Desktop -->
+    <section class="w-full hidden md:block">
+      <div class="w-265 mx-auto mt-15 flex items-center gap-x-6 text-[#6b7074]">
+        <div class="font-bold">
+          جدیدترین <span class="font-normal">ویدیوها</span>
+        </div>
+        <div class="w-230 h-0.5 bg-gray-300"></div>
+      </div>
+      <div class="w-265 h-206.25 mx-auto mt-5 flex">
+        <div class="w-4/10 h-fit">
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./toy-story-5-first-trailer-150x150.webp"
+                class="w-15 h-15 object-contain"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3 flex flex-col">
+              <h2 class="text-sm text-[#6b7074] mb-2">
+                اولین تریلر «داستان اسباب بازی ۵» وودی و ...
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>16 ساعت قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./Avengers_Doomsday_teaser.webp"
+                class="w-15 h-15 object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3">
+              <h2 class="text-sm text-[#6b7074]">
+                اولین تیزر فیلم «انتقام‌جویان: روز نابود ...
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs mt-3 text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>1 ماه قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./گوشواره-ژوپینگ-2-150x150.webp"
+                class="w-15 h-15 object-contain"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3">
+              <h2 class="text-sm text-[#6b7074]">
+                راهنمای خرید گوشواره ژوپینگ
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs mt-3 text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>2 هفته قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./Daredevil-season-2-teaser-150x150.webp"
+                class="w-15 h-15 object-contain"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3">
+              <h2 class="text-sm text-[#6b7074]">
+                ببینید؛ اولین تیزر فصل دوم «دردویل: تولد ...
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs mt-3 text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>3 هفته قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./FortniteYukisRevenger-150x150.webp"
+                class="w-15 h-15 object-contain"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3">
+              <h2 class="text-sm text-[#6b7074]">
+                ببینید؛ دنباله‌ی «کیل بیل» یک فیلم انیمی ...
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs mt-3 text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>2 ماه قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div
+            class="w-full h-fit flex pt-5 pr-7.5 pb-5 pl-5 hover:bg-gray-100 hover:border-r-6 hover:border-r-red-400"
+          >
+            <div class="w-1/4 h-fit">
+              <img
+                src="./SuperMarioGalaxyMovieTrailer-150x150.webp"
+                class="w-15 h-15 object-contain"
+                alt=""
+              />
+            </div>
+            <div class="w-3/4 h-fit pl-25 pr-3">
+              <h2 class="text-sm text-[#6b7074]">
+                اولین تریلر فیلم سوپر ماریو گلکسی از دنب ...
+              </h2>
+              <div
+                class="mt-auto flex items-center justify-between text-xs mt-3 text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <svg class="w-4 h-4"><use href="#time"></use></svg>
+                  <span>3 ماه قبل</span>
+                </div>
+                <div class="flex items-center justify-center">
+                  <svg class="w-6 h-6 text-[#6b7074]">
+                    <use href="#dots"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="w-80 h-0.5 mx-auto text-gray-100" />
+          <div class="w-full mt-20">
+            <a
+              href=""
+              class="border-[#e4e3e3] border-2 rounded-lg py-2.5 px-10 text-sm text-[#6b7074] font-bold"
+              >ویدیوهای بیشتر</a
+            >
+          </div>
+        </div>
+        <div class="w-0.5 h-185 bg-gray-100"></div>
+        <div class="w-6/10 h-full pr-8">
+          <div class="w-full">
+            <video
+              src="./Avengers：-Doomsday-｜-Only-in-Theaters-December-18-2026.mp4"
+              poster="./Avengers_Doomsday_teaser.webp"
+              controls
+              class="object-cover"
+            ></video>
+          </div>
+          <div class="w-full">
+            <h2 class="text-xl text-[#6b7074] mt-8">
+              اولین تیزر فیلم «انتقام‌جویان: روز نابودی» از بازگشت «کاپیتان
+              امریکا» خبر می‌دهد
+            </h2>
+          </div>
+          <div class="w-15 h-0.5 bg-sky-300 mt-8 pr-8"></div>
+          <div class="mt-8 w-full text-justify line-clamp-3 text-[#6b7074]">
+            <p>
+              جدیدترین فیلم اونجرز یا همان «انتقام‌جویان: روز نابودی» (Avengers:
+              Doomsday) که برای اکران تا یک سال دیگر در نظر گرفته شده است، با
+              اختلاف بدترین مارکتینگ تاریخ فیلم‌های ابرقهرمانی و استودیویی بزرگ
+              را تجربه کرده است. مارول آن‌قدر از فیلم حرف نزده و چیزی نشان
+              نداده، که اینترنت پر است از ویدیوهای ساخته
+            </p>
+          </div>
+          <div
+            class="w-full h-fit mt-15 flex justify-between text-[#afb6bc] text-sm font-bold mr-5"
+          >
+            <div class="w-full h-fit flex gap-2">
+              <img
+                src="./Default_Profile_Picture1.webp"
+                class="w-7.5 h-7.5 object-contain rounded-2xl"
+                alt=""
+              />
+              <h6>رضا معتضدی</h6>
+              <p class="mr-5">5 روز قبل</p>
+            </div>
+            <div>0</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & articles for tablet & desktop -->
+    <section class="w-full px-40 mt-20 hidden md:block">
+      <div class="w-full h-fit flex items-center">
+        <div class="w-17/100 text-md text-[#6b7074]">
+          <span class="font-bold">جدیدترین</span> اخبار و مقاله ها
+        </div>
+        <div class="w-83/100 h-0.5 bg-gray-200"></div>
+      </div>
+      <div class="w-full flex mt-3">
+        <div class="w-7/10 h-full grid grid-cols-3 gap-5">
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./پکیج-1-768x486.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین پکیج ایران رادیاتور ۲۴۰۰۰؛ بررسی و مقایسه کامل مدل‌های
+              موجود
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-9 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Fateme_Hassan_Aghaei-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">فاطمه حسن آقایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-9 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">3 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./best-ointment-for-bed-sores-12-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین پماد برای زخم بستر سالمندان
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-14 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./0T3A3748-scaled-e1758107984660-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">مریم بابایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-14 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">5 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Spider-Noir-TV-Show-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              هرچه باید درباره سریال «اسپایدر نوآر» بدانید؛ نیکلاس کیج در قامت
+              مردعنکبوتی
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-8 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">متین میرزایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-8 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">6 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Bild_Samsung_Galaxy_A56_5G-0495_resized-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              تاریخ احتمالی معرفی گلکسی A57 و A37 لو رفت
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-15 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-15 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">8 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./gsmarena_002_resized-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              متا تا پایان سال جاری میلادی یک ساعت هوشمند معرفی می‌کند
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-9 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-9 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">9 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./gsmarena_001-2-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              سامسونگ با محدود کردن کارمندان از اسرار گلکسی S27 محافظت می‌کند
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-9 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-9 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">10 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./هود-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین مدل هود مخفی داتیس؛ کدام انتخاب ارزش خرید دارد؟
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-8 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Fateme_Hassan_Aghaei-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">فاطمه حسن آقایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-8 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">10 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./gemini-3.1-pro-cover_resized-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              گوگل از مدل هوش مصنوعی جمنای ۳.۱ پرو رونمایی کرد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-13 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-13 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">11 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./toy-story-5-first-trailer-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              اولین تریلر «داستان اسباب بازی ۵» وودی و باز را به نبرد با تبلت‌ها
+              می‌برد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">رضا معتضدی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">11 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Untitled-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین مدل پکیج ایران‌رادیاتور؛ کدام گزینه برای خانه شما مناسب‌
+              است؟
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./کیان-سیسان-2-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">کیان سیسان</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">23 ساعت قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./The-Odyssey-Christopher-Nolan-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              همه‌چیز درباره فیلم «ادیسه» نولان؛ از قصه و بازیگران تا تاریخ
+              اکران
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">نیما رمضانپور</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./eyebrow-lift-with-threads-7-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              همه چیز درباره‌ لیفت ابرو با نخ
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-18 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./0T3A3748-scaled-e1758107984660-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">مریم بابایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-18 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./gsmarena_001_resized-3-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              مشخصات کامل سری پوکو X8 پرو فاش شد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-10 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-10 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Mercy-Movie-Review-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              نقد فیلم «بخشش» (Mercy)؛ بخشش لازم نیست، اعدامش کنید!
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-5 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">متین میرزایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-5 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./2-6-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              مدل فیک گلکسی S26 اولترا با قیمت ۷۲ دلار راهی بازار شد!
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-12 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-12 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Gemini-app-Music-1c_resized-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              هوش مصنوعی گوگل جمنای حالا آهنگ‌سازی می‌کند!
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-12 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-12 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./what-is-solarium-1-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              همه چیز درباره‌ سولار؛ آفتاب بهتر است یا سولاریوم؟
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-12 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./0T3A3748-scaled-e1758107984660-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">مریم بابایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-12 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./gsmarena_000_resized-7-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              گوگل پیکسل 10a با تراشه قدیمی و قیمت ۴۹۹ دلار معرفی شد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Esfandiari-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">یوسف اسفندیاری</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./میکس-عذای-کودک-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین وسیله برای میکس غذای کودک؛ غذاساز بخریم، مخلوط‌کن یا
+              گوشت‌کوب؟
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Fateme_Hassan_Aghaei-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">فاطمه حسن آقایی</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">دیروز</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./ovn2eHUXwEaYwB9owrg8gY4awpj22-topaz-enhance-3.6x-exposure-1-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              بهترین فیلم‌های واگنر مورا؛ از «گربه چکمه‌پوش» تا «مامور مخفی»
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-7 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">نیما رمضانپور</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-7 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">2 روز قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./movies-to-watch-this-week-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              آخر هفته فیلم و سریال چی ببینیم؟ (هفته چهارم بهمن ۱۴۰۴)
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-13 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Default_Profile_Picture1.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">نیما رمضانپور</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-13 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">2 روز قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Star-Wars_-Galactic-Racer-1-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              اولین تریلر گیم‌پلی بازی مسابقه‌ای Star Wars: Galactic Racer منتشر
+              شد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-8 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Vahid_Golbad-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">وحید گلباد</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-8 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">2 روز قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./Chia-seeds2-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              دانه چیا برای لاغری شکم و پهلو
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-20 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./PicsArt_11-18-04.01.05-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">زهرا سهرابی پور</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-20 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">2 روز قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="h-81 border border-gray-200 border-b-gray-400 rounded-sm">
+            <div class="w-full h-ull rounded-sm overflow-hidden">
+              <img
+                src="./4_loop-284x180.webp"
+                class="w-full h-full object-cover"
+                alt=""
+              />
+            </div>
+            <div class="w-full line-clamp-3 text-[15px] p-4">
+              ببینید؛ تریلر جدید ۴:LOOP گیم‌پلی بازی را معرفی می‌کند می‌پردازد
+            </div>
+
+            <div class="flex flex-row text-[#afb6bc] px-3">
+              <div class="w-1/2 flex justify-center items-center mt-9 gap-x-2">
+                <div>
+                  <a
+                    href="#"
+                    class="inline-flex items-center shadow-xs leading-5 rounded-full overflow-hidden"
+                  >
+                    <img
+                      src="./Vahid_Golbad-60x60.webp"
+                      class="w-8 h-8 object-cover"
+                      alt=""
+                    />
+                  </a>
+                </div>
+                <div class="w-full h-full inline-flex items-center">
+                  <p class="text-xs">وحید گلباد</p>
+                </div>
+              </div>
+              <div class="w-1/2 flex mt-9 gap-x-2">
+                <div class="flex items-center">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="w-full flex items-center">
+                  <p class="text-xs">2 روز قبل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="w-3/10 h-full mr-6">
+          <div class="w-full h-full">
+            <img
+              src="./mag-plus.webp"
+              class="w-full h-full object-cover"
+              alt=""
+            />
+          </div>
+          <div class="w-full h-full mt-6 border border-gray-200 border-b-0">
+            <div class="w-full flex items-center gap-x-20 mt-8">
+              <div class="w-10 h-0.25 bg-[#65d1df]"></div>
+              <div class="w-full mx-auto text-[#6b7074] font-bold">
+                راهنمای خرید
+              </div>
+            </div>
+            <div class="w-full h-full mx-auto">
+              <img
+                src="./digikala-kalabarg-shopping-guide-150x150.webp"
+                class="w-25 h-25 mx-auto rounded-md mt-12"
+                alt=""
+              />
+            </div>
+            <div class="w-full p-6 text-[#6b7074] text-center font-bold">
+              راهنمای خرید با کالابرگ از دیجی کالا؛ لیست اقلام و نحوه پرداخت
+            </div>
+          </div>
+
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img src="./قرص-ویتامین-e-60x60.webp" class="rounded-sm" alt="" />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                لیست بهترین قرص‌های ویتامین E
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">2 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./Lamel-eyeshadow-palette-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                ماندگارترین پالت سایه رنگی ساخت برند انگلیسی لامل
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">3 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./The-best-Lamel-glitter-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                بهترین گلیتر تولید انگلستان در دیجی‌کالا
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">3 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img src="./سوپر-مارکت-4-60x60.webp" class="rounded-sm" alt="" />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                شگردهای خرید در سوپرمارکت پس از حذف ارز ترجیحی
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">8 ساعت قبل</div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="w-full h-20 border border-gray-200 border-t-0 border-b-2 border-b-gray-900 bg-[#fafafa] flex justify-center items-center text-[#a6a9ab] text-[16px]"
+          >
+            مشاهده عناوین بیشتر
+          </div>
+
+          <div class="w-full h-full mt-6 border border-gray-200 border-b-0">
+            <div class="w-full flex items-center gap-x-20 mt-8">
+              <div class="w-10 h-0.25 bg-[#65d1df]"></div>
+              <div class="w-full mx-auto text-[#6b7074] font-bold">
+                خواندنی ها
+              </div>
+            </div>
+            <div class="w-full h-full mx-auto">
+              <img
+                src="./digikala-kalabarg-shopping-guide-150x150.webp"
+                class="w-25 h-25 mx-auto rounded-md mt-12"
+                alt=""
+              />
+            </div>
+            <div class="w-full p-6 text-[#6b7074] text-center font-bold">
+              راهنمای خرید با کالابرگ از دیجی کالا؛ لیست اقلام و نحوه پرداخت
+            </div>
+          </div>
+
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./digital-gold-investment-2-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                چرا طلای دیجیتال بخریم؛ راهنمای جامع سرمایه‌گذاری آنلاین طلا
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">3 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./A-mother-talks-to-her-child-who-has-anxiety-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                علائم اضطراب در کودکان و روش‌های مقابله با آن
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">3 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./cake-recipes-for-nowruz-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                ۱۰ مدل کیک عید نوروز برای سفره هفت‌سین + طرز تهیه
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">1 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./01_mung-brunet-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                کاشت سبزه ماش فوری و مرحله‌به‌مرحله + بهترین زمان
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">1 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img src="./haft-seen-1-60x60.webp" class="rounded-sm" alt="" />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                ۶۰ ایده برای تزیین سفره هفت سین
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">6 روز قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./home-outfits-for-nowruz-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                انواع مدل لباس خانگی برای عید (نوروز ۱۴۰۵)
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">1 هفته قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./Food-for-Ramadan-Suhoor-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                سحری چی بخوریم؛ لیست غذاهای سحری ماه رمضان
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">5 ساعت قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img
+                src="./woman-manto-for-new-year-5-60x60.webp"
+                class="rounded-sm"
+                alt=""
+              />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                مدل مانتو فوق العاده شیک و جدید ۱۴۰۵
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">1 ساعت قبل</div>
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-30 flex border border-gray-200 border-b-0">
+            <div class="w-3/10 h-full flex items-center justify-end">
+              <img src="./father-day-60x60.webp" class="rounded-sm" alt="" />
+            </div>
+            <div class="w-7/10 h-full flex flex-col">
+              <div
+                class="w-full h-full text-sm text-[#6b7074] line-clamp-2 p-4"
+              >
+                کادو روز پدر؛ ۱۱۰ ایده جذاب برای هدیه روز پدر
+              </div>
+
+              <div
+                class="w-full h-full flex items-center p-4 gap-x-2 text-sm text-[#afb6bc]"
+              >
+                <div class="">
+                  <svg class="w-5 h-5">
+                    <use href="#time"></use>
+                  </svg>
+                </div>
+                <div class="">1 ماه قبل</div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="w-full h-20 border border-gray-200 border-t-0 border-b-2 border-b-gray-900 bg-[#fafafa] flex justify-center items-center text-[#a6a9ab] text-[16px]"
+          >
+            مشاهده عناوین بیشتر
+          </div>
+        </aside>
+      </div>
+    </section>
+    <div class="gap-x-5 w-full mt-20 px-40 hidden md:block">
+      <div class="flex items-center gap-5">
+        <div class="w-125 h-0.25 bg-gray-300"></div>
+        <div class="">
+          <button
+            class="border border-gray-400 text-[15px] text-[#7c7c7c] font-bold px-6 py-2 rounded-md hidden lg:block"
+          >
+            مشاهده عناوین بیشتر
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer for mobile -->
+    <section class="max-w-sm bg-[#202020] md:hidden">
+      <a
+        href="#top"
+        class="w-13 h-13 bg-[#63d0df] rounded-md flex items-center justify-center shadow-md transition fixed bottom-30 right-5"
+      >
+        <!-- Arrow Up Icon -->
+        <svg
+          version="1.0"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24px"
+          height="24px"
+          viewBox="0 0 512.000000 512.000000"
+          preserveAspectRatio="xMidYMid meet"
+        >
+          <g
+            transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+            fill="white"
+            stroke="none"
+          >
+            <path
+              d="M2481 5109 c-18 -6 -50 -21 -70 -34 -20 -13 -464 -452 -987 -977
+            -1050 -1052 -990 -984 -988 -1113 1 -95 28 -140 156 -270 134 -135 186 -165
+            288 -165 126 0 113 -11 727 603 l553 552 2 -1750 3 -1750 25 -49 c34 -66 100
+            -123 167 -142 42 -12 91 -15 221 -12 144 3 173 6 213 24 58 27 116 84 143 143
+            l21 46 3 1750 2 1750 568 -567 c637 -635 599 -605 737 -596 67 4 82 9 130 43
+            78 53 243 229 268 284 29 64 28 160 -1 226 -19 43 -177 205 -985 1011 -666
+            665 -974 966 -1001 979 -47 21 -148 28 -195 14z"
+            ></path>
+          </g>
+        </svg>
+      </a>
+      <div
+        class="w-full h-10 flex justify-center items-center text-[14px] mt-3 text-[#ffffff]"
+      >
+        <span class="font-bold">عضویت</span> در خبرنامه
+      </div>
+      <div class="px-15">
+        <input
+          type="email"
+          id="email"
+          class="bg-[#fff] border border-[#8b8f92] text-[#777] text-sm rounded-md focus:ring-brand focus:border-brand block w-full mt-2 px-7 py-2.5 shadow-xs placeholder:text-body"
+          placeholder="آدرس ایمیل خود را وارد کنید"
+          required
+        />
+      </div>
+      <div class="flex justify-center">
+        <button
+          type="button"
+          class="text-white bg-[#63d0df] box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-md text-sm px-9 py-2 mt-5 focus:outline-none"
+        >
+          عضویت
+        </button>
+      </div>
+      <!-- social media icons -->
+      <div class="flex justify-center items-center gap-x-7 mt-7">
+        <svg class="w-7 h-7 text-[#a6a9ab]">
+          <use href="#instagram"></use>
+        </svg>
+        <svg class="w-7 h-7 text-[#a6a9ab]">
+          <use href="#aparat"></use>
+        </svg>
+        <svg class="w-7 h-7 text-[#a6a9ab]">
+          <use href="#telegram"></use>
+        </svg>
+        <svg class="w-7 h-7 text-[#a6a9ab]">
+          <use href="#twitter"></use>
+        </svg>
+      </div>
+      <div class="w-full h-full">
+        <p
+          class="text-[#fff] text-[11px] p-14 pt-5 font-bold text-center leading-6"
+        >
+          هر گونه کپی‌برداری جزئی یا کلی از مطالب دیجی‌کالا مگ بدون کسب مجوز
+          مکتوب ممنوع است. حقوق این سایت به شرکت نوآوران فن‌آوازه (فروشگاه
+          آنلاین دیجی‌کالا) تعلق دارد.
+        </p>
+      </div>
+    </section>
+
+    <!-- footer for tablet & desktop -->
+    <section class="w-full mt-15 px-35 py-10 bg-[#202020] hidden md:block">
+      <a
+        href="#top"
+        class="w-13 h-13 bg-[#63d0df] rounded-md flex items-center justify-center shadow-md transition fixed bottom-18 right-15"
+      >
+        <!-- Arrow Up Icon -->
+        <svg
+          version="1.0"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24px"
+          height="24px"
+          viewBox="0 0 512.000000 512.000000"
+          preserveAspectRatio="xMidYMid meet"
+        >
+          <g
+            transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+            fill="white"
+            stroke="none"
+          >
+            <path
+              d="M2481 5109 c-18 -6 -50 -21 -70 -34 -20 -13 -464 -452 -987 -977
+            -1050 -1052 -990 -984 -988 -1113 1 -95 28 -140 156 -270 134 -135 186 -165
+            288 -165 126 0 113 -11 727 603 l553 552 2 -1750 3 -1750 25 -49 c34 -66 100
+            -123 167 -142 42 -12 91 -15 221 -12 144 3 173 6 213 24 58 27 116 84 143 143
+            l21 46 3 1750 2 1750 568 -567 c637 -635 599 -605 737 -596 67 4 82 9 130 43
+            78 53 243 229 268 284 29 64 28 160 -1 226 -19 43 -177 205 -985 1011 -666
+            665 -974 966 -1001 979 -47 21 -148 28 -195 14z"
+            ></path>
+          </g>
+        </svg>
+      </a>
+      <div class="w-full flex items-center">
+        <div class="w-6/10">
+          <a href="/" class="text-sm text-[#fff]">دیجی‌کالا</a>
+          <a href="/" class="text-sm text-[#fff] mr-3">شرایط بازنشر</a>
+          <a href="/" class="text-sm text-[#fff] mr-3">فرصت‌های همکاری</a>
+          <a href="/" class="text-sm text-[#fff] mr-3">رفع مسؤولیت</a>
+          <a href="/" class="text-sm text-[#fff] mr-3">در دیجی‌کالا بفروشید</a>
+          <a href="/" class="text-sm text-[#fff] mr-3"
+            ><span class="font-bold">عضویت </span>در خبرنامه</a
+          >
+        </div>
+        <div class="w-3/10 p-2">
+          <input
+            type="email"
+            id="email"
+            class="bg-[#5a5f64] border border-[#8b8f92] text-[#777] text-sm rounded-md focus:ring-brand focus:border-brand block w-full px-5 py-2 shadow-xs placeholder:text-body"
+            placeholder="آدرس ایمیل خود را وارد کنید"
+            required
+          />
+        </div>
+        <div class="w-1/10">
+          <button
+            type="button"
+            class="text-white bg-[#63d0df] box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-md text-sm px-5 py-2 focus:outline-none"
+          >
+            عضویت
+          </button>
+        </div>
+      </div>
+      <div class="w-full flex items-center mt-5">
+        <div class="w-8/10">
+          <p class="text-[11px] text-[#fff]">
+            © هر گونه کپی‌برداری جزئی یا کلی از مطالب دیجی‌کالا مگ بدون کسب مجوز
+            مکتوب ممنوع است. حقوق این سایت به شرکت نوآوران فن‌آوازه (فروشگاه
+            آنلاین دیجی‌کالا) تعلق دارد.
+          </p>
+        </div>
+        <div class="w-2/10 flex justify-center items-center gap-x-7">
+          <svg class="w-7 h-7 text-[#a6a9ab]">
+            <use href="#instagram"></use>
+          </svg>
+          <svg class="w-7 h-7 text-[#a6a9ab]">
+            <use href="#aparat"></use>
+          </svg>
+          <svg class="w-7 h-7 text-[#a6a9ab]">
+            <use href="#telegram"></use>
+          </svg>
+          <svg class="w-7 h-7 text-[#a6a9ab]">
+            <use href="#twitter"></use>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <script src="./node_modules/flowbite/dist/flowbite.min.js"></script>
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
